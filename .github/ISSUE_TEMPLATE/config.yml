@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Pertanyaan dan ide
+    url: https://github.com/ahmad-rian/markasui/discussions
+    about: Tanya cara pakai atau usulkan ide di Discussions.
+  - name: Dokumentasi
+    url: https://markas.jenderalcorp.com/docs/introduction
+    about: Panduan instalasi, CLI, theming, dan semua komponen.
+  - name: Laporan keamanan
+    url: https://github.com/ahmad-rian/markasui/security/advisories/new
+    about: Laporkan celah keamanan secara privat, jangan lewat issue publik.

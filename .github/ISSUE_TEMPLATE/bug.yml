@@ -8,7 +8,8 @@ body:
     validations: { required: true }
   - type: dropdown
     id: framework
-    attributes: { label: Framework, options: [Blade, React, Vue] }
+    attributes:
+      { label: Framework, options: [Blade, React, Vue, Svelte, Astro, Angular] }
     validations: { required: true }
   - type: textarea
     id: steps

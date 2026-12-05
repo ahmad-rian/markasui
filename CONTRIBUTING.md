@@ -1,6 +1,6 @@
 # Contributing to MarkasUI
 
-Thanks for helping. This guide covers repository setup and the component standards.
+Thanks for helping. This guide covers repository setup and the component standards. By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Setup
 
